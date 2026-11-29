@@ -8,6 +8,29 @@ bookings list as you type.
 
 ## How to run it
 
+## Static HTML version
+
+The site can also run without PHP or MySQL. Open `index.html` locally or
+publish the entire folder to GitHub Pages, Netlify, Cloudflare Pages, or
+another static host.
+
+Static pages:
+
+- `index.html`
+- `about.html`
+- `areas.html`
+- `services.html`
+- `pricing.html`
+- `book.html`
+- `bookings.html`
+- `edit.html`
+- `contact.html`
+
+The static booking pages use browser `localStorage` for add, edit, delete,
+search and filter demonstrations. Static hosting does not provide shared
+database storage across users or devices; use the PHP/MySQL version for
+server-side booking data.
+
 1. Install XAMPP, then start Apache and MySQL in the XAMPP control panel.
 2. Copy this folder into `C:\xampp\htdocs\mwananchi-garbage`.
 3. Open http://localhost/phpmyadmin, click **Import**, and import

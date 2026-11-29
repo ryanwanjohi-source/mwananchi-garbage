@@ -1,15 +1,39 @@
 <?php $page_title = 'About Mwananchi Garbage'; include 'includes/header.php'; ?>
 
-<main>
-<p>Mwananchi Garbage is a waste collection company started by Nairobi residents who were tired of irregular collections — trucks that came some weeks and not others, and waste piling up at estate gates. "Mwananchi" means the ordinary citizen, and that is who we work for: households and small businesses that need their waste gone, on a day they can plan around.</p>
-<p>We run fixed routes on fixed days. Every customer knows their collection day, every crew follows the same route sheet, and every load is taken to a licensed disposal site or sorted for recycling. If a truck breaks down, a second truck covers the route the same day — the collection still happens.</p>
-<h2>What we stand for</h2>
-<ul>
-<li><strong>On time.</strong> Your collection day does not change from week to week.</li>
-<li><strong>Honest pricing.</strong> One monthly price, agreed before we start. No charges at the gate.</li>
-<li><strong>Clean finish.</strong> The crew sweeps the bin area before they leave.</li>
-<li><strong>Less to landfill.</strong> Paper, plastic, glass and metal are sorted and sent for recycling.</li>
-</ul>
+<main class="page-main">
+  <section class="page-hero">
+    <p class="eyebrow">About us</p>
+    <h2>Waste collection built around your community.</h2>
+  </section>
+
+  <section class="content-section split-content">
+    <div>
+      <p class="lead">Mwananchi means the ordinary citizen. We built this service for households and small businesses that need reliable waste collection they can plan around.</p>
+      <p>Our fixed routes mean every customer knows the collection day, while every crew follows a clear route sheet. Waste is taken to licensed disposal sites or sorted for recycling.</p>
+    </div>
+    <div class="impact-panel">
+      <span>Our commitment</span>
+      <strong>Cleaner estates.<br>Reliable service.</strong>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <div class="section-heading">
+      <p class="eyebrow">What we stand for</p>
+      <h2>Simple principles, consistently delivered</h2>
+    </div>
+    <div class="values-grid">
+      <article><span>01</span><h3>On time</h3><p>Your collection day stays consistent from week to week.</p></article>
+      <article><span>02</span><h3>Honest pricing</h3><p>One clear monthly price agreed before we start.</p></article>
+      <article><span>03</span><h3>Clean finish</h3><p>The crew leaves the bin area swept and tidy.</p></article>
+      <article><span>04</span><h3>Less landfill</h3><p>Useful materials are sorted and sent for recycling.</p></article>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div><p class="eyebrow">Join our routes</p><h2>Ready for a cleaner estate?</h2></div>
+    <a class="button button-light" href="book.php">Start a booking</a>
+  </section>
 </main>
 
 <aside>

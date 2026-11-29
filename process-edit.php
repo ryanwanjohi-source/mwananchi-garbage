@@ -32,6 +32,11 @@ if (isset($_POST['id'])) {
  if (!in_array($service, $services, true)) {
  $errors['service'] = 'Please choose a service.';
  }
+ $stmt = $pdo->prepare('SELECT COUNT(*) FROM bookings WHERE id = :id');
+ $stmt->execute([':id' => $id]);
+ if ((int) $stmt->fetchColumn() === 0) {
+ $errors['id'] = 'This booking no longer exists.';
+ }
 
  if (!empty($errors)) {
  $_SESSION['errors'] = $errors;

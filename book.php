@@ -16,7 +16,21 @@ unset($_SESSION['errors'], $_SESSION['old']);
 include 'includes/header.php';
 ?>
 
-<main>
+<main class="page-main">
+<section class="page-hero compact">
+  <p class="eyebrow">Collection request</p>
+  <h2>Book your first pickup</h2>
+</section>
+<section class="content-section booking-layout">
+<div class="booking-intro">
+<p class="lead">Tell us what you need. We will call you the same working day to confirm the collection day and final price.</p>
+<ul class="check-list">
+<li>Choose a fixed collection route</li>
+<li>Receive confirmation before service</li>
+<li>No payment at the gate</li>
+</ul>
+</div>
+<div class="form-panel">
 <?php if (isset($_GET['booked']) && $_GET['booked'] === '1'): ?>
 <?php
 $stmt = $pdo->query(
@@ -32,7 +46,6 @@ $booking = $stmt->fetch();
 <p><a href="bookings.php">See all bookings</a></p>
 <?php endif; ?>
 <?php endif; ?>
-<p>New customer, extra pickup or skip hire — fill in this form and we will call you back the same working day to confirm the day and the price before anything is booked.</p>
 <form id="book-form" action="process-book.php" method="POST">
 <label for="fullname">Full name</label>
 <input type="text" id="fullname" name="fullname" value="<?= htmlspecialchars($old['fullname'] ?? '') ?>" required>
@@ -67,6 +80,8 @@ $booking = $stmt->fetch();
 <button type="submit">Book a collection</button>
 <p id="form-message" aria-live="polite"></p>
 </form>
+</div>
+</section>
 </main>
 
 <aside>

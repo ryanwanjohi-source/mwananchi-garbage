@@ -27,14 +27,20 @@ if ($q === '') {
 }
 include 'includes/header.php';
 ?>
-<main>
+<main class="page-main">
+<section class="page-hero compact">
+  <p class="eyebrow">Booking management</p>
+  <h2>Collection bookings</h2>
+</section>
+<section class="content-section">
 <?php if (isset($_GET['updated'])): ?>
-<p>Booking saved.</p>
+<p class="status-message success">Booking saved.</p>
 <?php elseif (isset($_GET['deleted'])): ?>
-<p>Booking deleted.</p>
+<p class="status-message success">Booking deleted.</p>
 <?php endif; ?>
-<p>Every booking the team has taken, newest first. Search by name, phone, area or service.</p>
-<form method="GET" action="bookings.php">
+<div class="booking-toolbar">
+<p class="lead">Every booking, newest first.</p>
+<form class="search-form" method="GET" action="bookings.php">
 <label for="q">Search bookings</label>
 <input type="search" id="q" name="q" value="<?= htmlspecialchars($q) ?>">
 <button type="submit">Search</button>
@@ -42,6 +48,7 @@ include 'includes/header.php';
 <a href="bookings.php">Show all</a>
 <?php endif; ?>
 </form>
+</div>
 <p><?= count($bookings) ?> booking(s)<?= $q !== '' ? ' matching "' . htmlspecialchars($q) . '"' : '' ?>.</p>
 <?php if (!empty($bookings)): ?>
 <p>
@@ -79,6 +86,7 @@ include 'includes/header.php';
 <?php if (empty($bookings)): ?>
 <p>No bookings yet. <a href="book.php">Book a collection</a> to add the first one.</p>
 <?php endif; ?>
+</section>
 </main>
 <aside>
 <h2>Collection notices</h2>

@@ -26,12 +26,21 @@ $shown = [
 ];
 include 'includes/header.php';
 ?>
-<main>
+<main class="page-main">
+<section class="page-hero compact">
+  <p class="eyebrow">Booking management</p>
+  <h2>Edit collection details</h2>
+</section>
+<section class="content-section booking-layout">
+<div class="booking-intro">
+<p class="lead">Update the customer, route or service for this booking.</p>
+</div>
+<div class="form-panel">
 <?php if (!$booking): ?>
 <p>No booking with that number. <a href="bookings.php">Back to bookings</a></p>
 <?php else: ?>
 <p>Change what needs changing, then save.</p>
-<form action="process-edit.php" method="POST">
+<form id="edit-form" action="process-edit.php" method="POST">
 <input type="hidden" name="id" value="<?= (int) $booking['id'] ?>">
 <label for="fullname">Full name</label>
 <input type="text" id="fullname" name="fullname" value="<?= htmlspecialchars($shown['fullname']) ?>" required>
@@ -67,6 +76,8 @@ include 'includes/header.php';
 </form>
 <p><a href="bookings.php">Back to bookings without saving</a></p>
 <?php endif; ?>
+</div>
+</section>
 </main>
 <aside>
 <h2>Collection notices</h2>

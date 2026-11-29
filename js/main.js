@@ -8,30 +8,34 @@
 // the same fields again in process-book.php; these checks are the polite
 // first pass, not the protection.
 const bookForm = document.querySelector('#book-form');
+const editForm = document.querySelector('#edit-form');
 const formMessage = document.querySelector('#form-message');
 
-if (bookForm) {
-  bookForm.addEventListener('submit', function (event) {
+function validateCustomerForm(form) {
+  form.addEventListener('submit', function (event) {
     const name = document.querySelector('#fullname');
     const phone = document.querySelector('#phone');
 
     if (name.value.trim() === '') {
       event.preventDefault();
-      formMessage.textContent = 'Please enter your full name.';
+      if (formMessage) formMessage.textContent = 'Please enter your full name.';
       name.focus();
       return;
     }
 
     if (phone.value.trim().length < 9) {
       event.preventDefault();
-      formMessage.textContent = 'Please enter a valid phone number.';
+      if (formMessage) formMessage.textContent = 'Please enter a valid phone number.';
       phone.focus();
       return;
     }
 
-    formMessage.textContent = '';
+    if (formMessage) formMessage.textContent = '';
   });
 }
+
+if (bookForm) validateCustomerForm(bookForm);
+if (editForm) validateCustomerForm(editForm);
 
 // Behaviour 2 — filter the bookings list as you type: every keystroke in
 // the filter box hides the table rows that do not contain the text.

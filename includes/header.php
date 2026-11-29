@@ -14,7 +14,7 @@ $page_title = $page_title ?? 'Mwananchi Garbage';
 </head>
 <body>
 <header>
-<p><strong>Mwananchi Garbage</strong></p>
+<p><strong>Mwananchi</strong> Garbage</p>
 <h1><?php echo htmlspecialchars($page_title); ?></h1>
 </header>
 <nav>

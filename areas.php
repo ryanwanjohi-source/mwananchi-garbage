@@ -1,9 +1,14 @@
 <?php $page_title = 'Collection areas and days'; include 'includes/header.php'; ?>
 
-<main>
-<p>Every area has one fixed household collection day. Business customers are collected two or three times a week on the same route. Bins should be out by 7 a.m.</p>
+<main class="page-main">
+<section class="page-hero compact">
+  <p class="eyebrow">Collection routes</p>
+  <h2>Find your collection day</h2>
+</section>
+<section class="content-section">
+<p class="lead">Every area has one fixed household collection day. Business customers are collected two or three times a week. Bins should be out by 7 a.m.</p>
 <div class="table-scroll">
-<table>
+<table class="schedule-table">
 <caption>Household collection schedule</caption>
 <thead>
 <tr><th>Area</th><th>Collection day</th><th>Truck passes</th></tr>
@@ -21,6 +26,7 @@
 </table>
 </div>
 <p>Not on the list? We add new estates when twenty households sign up — <a href="contact.php">tell us where you are</a> and we will start a route sheet for your area.</p>
+</section>
 </main>
 
 <aside>
